@@ -1,0 +1,35 @@
+﻿archivo,variable,descripcion,tipo,unidad,valores_permitidos,rango_observado,n_filas,celdas_vacias,no_aplica,faltantes_reales,codigo_de_vacio,significado_del_vacio,indicador
+B4_resultados_brutos.csv,codigo,Identificador de la ejecución: E-[config]-[escenario]-[caso]-[NN],texto,—,patrón E-O1|O2-…-01…30,,1321,0,0,0,,,clave
+B4_resultados_brutos.csv,fecha,Fecha y hora de inicio de la ejecución,fecha y hora ISO 8601,UTC−5,2026-11-17T07:01:20 a 2026-11-17T12:26:19,,1321,0,0,0,,,
+B4_resultados_brutos.csv,configuracion,Forma de integrar los servicios (variable independiente),categórica nominal,—,O1 línea base | O2 modelo,,1321,0,0,0,,,VI
+B4_resultados_brutos.csv,escenario,"Escenario de prueba; en «fallar», la letra es el tipo de fallo",categórica nominal,—,incorporar | retirar | comunicar | reposo | fallar-a (proceso terminado) | fallar-b (excepción) | fallar-c (sin respuesta) | fallar-d (sin red),,1321,0,0,0,,,
+B4_resultados_brutos.csv,caso,Caso de integración medido,categórica nominal,—,biblioteca | calendario | alquilaya | alquilaya-calendario (comunicar) | total (memoria en reposo),,1321,0,0,0,,,
+B4_resultados_brutos.csv,repeticion,Número de repetición dentro de la serie,entero,—,1 a 30,1 a 30,1321,0,0,0,,,
+B4_resultados_brutos.csv,commit_nucleo,Commit del núcleo (o de la línea base) al iniciar la serie,texto (SHA-1),—,40 caracteres hexadecimales,,1321,0,0,0,,,
+B4_resultados_brutos.csv,commit_servicio,Commit del servicio medido,texto (SHA-1),—,40 caracteres hexadecimales,,1321,961,961,0,vacío,No aplica a este escenario,
+B4_resultados_brutos.csv,lineas_nucleo,Líneas agregadas y eliminadas en el núcleo durante la ejecución,entero,líneas,0 o más; esperado 0 en O2,0 a 41,1321,961,961,0,vacío,No aplica a este escenario,"I1, I2"
+B4_resultados_brutos.csv,recompilo_nucleo,Si se recompiló el núcleo,binaria,—,Sí | No,,1321,961,961,0,vacío,No aplica a este escenario,I3
+B4_resultados_brutos.csv,interacciones_registradas,Eventos que el núcleo registró como entregados,entero,eventos,0 | 1,0 a 1,1321,1261,1261,0,vacío,No aplica a este escenario,I6
+B4_resultados_brutos.csv,interacciones_observadas,Eventos que el suscriptor anotó como recibidos,entero,eventos,0 | 1,1 a 1,1321,1261,1261,0,vacío,No aplica a este escenario,I6
+B4_resultados_brutos.csv,nucleo_operativo,La aplicación base respondió con el mismo proceso después del fallo,binaria,—,Sí | No,,1321,661,661,0,vacío,No aplica a este escenario; o ejecución inválida,I7
+B4_resultados_brutos.csv,demas_operativos,Los otros dos servicios respondieron después del fallo,binaria,—,Sí | No,,1321,661,661,0,vacío,No aplica a este escenario; o ejecución inválida,I8
+B4_resultados_brutos.csv,resultado,Resultado de la ejecución según su escenario,binaria,—,Éxito | Error,,1321,1,1,0,vacío,Ejecución inválida,
+B4_resultados_brutos.csv,codigo_error,Código de error del contrato,categórica nominal,—,SERVICIO_NO_DISPONIBLE | TIEMPO_AGOTADO,,1321,1141,1141,0,vacío,No hubo error del contrato,
+B4_resultados_brutos.csv,tiempo_ms,Comunicar: de la publicación a la recepción. Reposo: respuesta del servicio al sondeo,numérica continua,ms (reloj del dispositivo),mayor que 0,0.01 a 3.834,1321,1081,1081,0,vacío,No aplica a este escenario,complementaria
+B4_resultados_brutos.csv,tiempo_total_host_ms,"Tiempo total para incorporar o retirar, hasta la disponibilidad",numérica continua,ms (reloj del equipo),mayor que 0,492 a 4215,1321,961,961,0,vacío,No aplica a este escenario,complementaria
+B4_resultados_brutos.csv,tiempo_descubrimiento_ms,Desde el aviso del sistema hasta que el núcleo actualiza su registro,numérica continua,ms (reloj del dispositivo),mayor que 0,129.847 a 163.966,1321,1141,1141,0,vacío,No aplica: solo existe en O2,complementaria
+B4_resultados_brutos.csv,memoria_mb,"Memoria PSS del proceso; en caso = total, de todos los procesos",numérica continua,MB,mayor que 0,41.4 a 196.6,1321,1171,1171,0,vacío,No aplica: en O1 los módulos no tienen proceso propio,complementaria
+B4_resultados_brutos.csv,invalida,Si falló el instrumento de medición,binaria,—,Sí | No,,1321,0,0,0,,,
+B4_resultados_brutos.csv,causa,Motivo de la invalidez,texto,—,adb_desconectado | registro_perdido | vps_caido | bufer_logcat_desbordado | fallo_no_aplicado,,1321,1320,1320,0,vacío,La ejecución es válida,
+B4_resultados_brutos.csv,observaciones,Notas que genera el analizador,texto,—,libre,,1321,600,600,0,vacío,Sin nota,
+B5_datos_procesados.csv,codigo,Identificador de la ejecución (enlaza con el crudo),texto,—,,,2850,0,0,0,,,clave
+B5_datos_procesados.csv,fecha,Fecha y hora de la ejecución,fecha y hora ISO 8601,UTC−5,,,2850,0,0,0,,,
+B5_datos_procesados.csv,configuracion,Configuración,categórica nominal,—,O1 | O2,,2850,0,0,0,,,VI
+B5_datos_procesados.csv,escenario,Escenario,categórica nominal,—,incorporar | retirar | comunicar | reposo | fallar,,2850,0,0,0,,,
+B5_datos_procesados.csv,tipo_fallo,Tipo de fallo provocado,categórica nominal,—,a | b | c | d,,2850,1530,1530,0,vacío,Solo aplica al escenario «fallar»,
+B5_datos_procesados.csv,caso,Caso de integración,categórica nominal,—,igual que en el crudo,,2850,0,0,0,,,
+B5_datos_procesados.csv,repeticion,Repetición,entero,—,1 a 30,1 a 30,2850,0,0,0,,,
+B5_datos_procesados.csv,medida,Nombre de la medida,categórica nominal,—,incorporar_total | retirar_total | comunicar_entrega | responder_estado | memoria_total | memoria_servicio | incorporar_descubrimiento | retirar_descubrimiento | I1_lineas_nucleo | I2_lineas_nucleo | I3_sin_recompilar | I6_por_contrato | I7_nucleo_operativo | I8_demas_operativos,,2850,0,0,0,,,"I1–I3, I6–I8 y complementarias"
+B5_datos_procesados.csv,valor,Valor de la medida,numérica,la de la columna «unidad»,continuas: mayor que 0; proporciones: 0 o 1,0 a 196.6,2850,0,0,0,,,
+B5_datos_procesados.csv,unidad,Unidad del valor,categórica nominal,—,s | ms | MB | líneas | 0/1,,2850,0,0,0,,,
+B5_datos_procesados.csv,atipico,"Fuera de 1,5 RIC en su grupo (Tukey). Se marca, no se elimina",binaria,—,Sí | No,,2850,0,0,0,,,

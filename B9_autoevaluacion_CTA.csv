@@ -1,0 +1,10 @@
+﻿eslabon,que_une,estado,evidencia_archivo_y_linea_o_commit,brecha
+E1,Literatura → vacío,Parcial,B1_matriz_antecedentes.csv:2; B1_bitacora_busqueda.md:33; B1_bitacora_busqueda.md:187; B1_estado_del_arte.md:3,"Las cadenas, bases y fechas constan, pero no se conservó el número de resultados de cada búsqueda"
+E2,Vacío y variables → instrumento y dataset,Parcial,B2_diccionario_datos.csv:2; B2_validez_confiabilidad.md:5; B2_ficha_FAIR.md:18,El conjunto de datos no tiene DOI
+E3,Recolección → dato crudo íntegro,Íntegro,B3_hashes_crudos.txt:3; B3_ficha_recoleccion.md:3; commit 953937a (datos),Ninguna conocida: coinciden los 2 740 SHA-256
+E4,Artefacto → resultados brutos,Parcial,B4_ejecucion_limpia.md:21; B4_resultados_brutos.csv:2; commits 82e19e4 (O₁) y 4827283 (O₂); commit e57b6e4,Desde los registros se recalcula todo; no se compilaron las aplicaciones Android ni se repitió la medición
+E5,Dato crudo → dato procesado y análisis,Íntegro,B5_preparar_analizar.py:55; B5_bitacora.csv:4; B5_resultados.csv:2; B5_sensibilidad.csv:40,Ninguna en la cadena. Las repeticiones no son independientes: declarado y tratado en la sensibilidad
+E6,Análisis → figura e interpretación,Íntegro,B6_generar_figuras.py:52; B6_trazabilidad.csv:2; B6_interpretacion.md:5,Ninguna conocida
+E7,Hallazgo → afirmación y conclusión,Parcial,B7_matriz_objetivo_hallazgo.csv:3; B7_discusion_conclusiones.md:15; B7_discusion_conclusiones.md:13,En OE3 falta que el autor revise personalmente las fichas de las 17 aplicaciones
+E8,Conclusión → informe y manuscrito,Parcial,B8_metodos.md:9; B8_revista_objetivo.md:9; B8_declaracion_IA.md:33; PENDIENTES.md:15,El informe es un borrador sin validación del asesor; 22 de sus referencias están sin PDF
+Nota,Los nombres de los eslabones son una propuesta,—,PENDIENTES.md,"El examen no enumera los ocho eslabones; se asociaron con los bloques 1 a 8. Si la guía usa otros, se reordenan las filas"

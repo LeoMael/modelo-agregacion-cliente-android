@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Datos del ámbito identidad.basica",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id_seudonimo", "nombre"],
+  "properties": {
+    "id_seudonimo": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "nombre": { "type": "string", "minLength": 1 }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Datos del ámbito aula.cursos.leer",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["cursos"],
+  "properties": {
+    "cursos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "nombre"],
+        "properties": { "id": { "type": "string" }, "nombre": { "type": "string" } }
+      }
+    }
+  }
+}

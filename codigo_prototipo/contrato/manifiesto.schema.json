@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ejemplo.edu/contrato/v0.1/manifiesto.schema.json",
+  "title": "Manifiesto de servicio (contrato v0.1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract_version",
+    "id",
+    "nombre",
+    "version",
+    "publicador",
+    "puntos_de_extension",
+    "red"
+  ],
+  "properties": {
+    "contract_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$"
+    },
+    "nombre": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "publicador": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nombre",
+        "tipo"
+      ],
+      "properties": {
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tipo": {
+          "enum": [
+            "institucional",
+            "estudiante",
+            "entidad_externa"
+          ]
+        }
+      }
+    },
+    "puntos_de_extension": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tipo",
+              "titulo",
+              "activity"
+            ],
+            "properties": {
+              "tipo": {
+                "const": "menu"
+              },
+              "titulo": {
+                "type": "string",
+                "maxLength": 30
+              },
+              "activity": {
+                "type": "string"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tipo",
+              "id"
+            ],
+            "properties": {
+              "tipo": {
+                "const": "tarjeta"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tipo",
+              "contexto",
+              "titulo",
+              "activity"
+            ],
+            "properties": {
+              "tipo": {
+                "const": "accion_contextual"
+              },
+              "contexto": {
+                "enum": [
+                  "aula.tarea",
+                  "aula.curso"
+                ]
+              },
+              "titulo": {
+                "type": "string",
+                "maxLength": 30
+              },
+              "activity": {
+                "type": "string"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ambitos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ambito",
+          "motivo"
+        ],
+        "properties": {
+          "ambito": {
+            "enum": [
+              "identidad.basica",
+              "identidad.token",
+              "aula.cursos.leer",
+              "aula.tareas.leer"
+            ]
+          },
+          "motivo": {
+            "type": "string",
+            "minLength": 5,
+            "maxLength": 120
+          }
+        }
+      },
+      "uniqueItems": true
+    },
+    "eventos": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "publica": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+(\\.[a-z0-9_]+)+$"
+          },
+          "uniqueItems": true
+        },
+        "suscribe": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+(\\.[a-z0-9_]+)+$"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "red": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requiere_internet"
+      ],
+      "properties": {
+        "requiere_internet": {
+          "type": "boolean"
+        },
+        "dominios": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "hostname"
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

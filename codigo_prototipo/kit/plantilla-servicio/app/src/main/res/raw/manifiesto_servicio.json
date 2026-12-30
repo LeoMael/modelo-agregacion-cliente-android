@@ -1,0 +1,30 @@
+{
+  "contract_version": "0.2",
+  "id": "edu.ejemplo.servicio.plantilla",
+  "nombre": "Mi servicio",
+  "version": "1.0.0",
+  "publicador": {
+    "nombre": "Publicador (completar)",
+    "tipo": "estudiante"
+  },
+  "puntos_de_extension": [
+    {
+      "tipo": "menu",
+      "titulo": "Mi servicio",
+      "activity": ".MainActivity"
+    },
+    {
+      "tipo": "tarjeta",
+      "id": "resumen"
+    }
+  ],
+  "ambitos": [
+    {
+      "ambito": "identidad.basica",
+      "motivo": "Saludarte por tu nombre"
+    }
+  ],
+  "red": {
+    "requiere_internet": false
+  }
+}

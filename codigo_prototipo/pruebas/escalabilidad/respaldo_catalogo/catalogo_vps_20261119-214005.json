@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "actualizado": "2026-11-13T16:01:29Z",
+  "servicios": [
+    {
+      "paquete": "edu.ejemplo.servicio.biblioteca",
+      "huellas_sha256": [
+        "61:B2:27:EA:59:F4:8E:48:D9:A5:08:12:CD:C8:9D:92:51:ED:5E:46:93:DF:3E:34:2C:94:37:C2:1F:F5:3D:EC"
+      ],
+      "estado": "aprobado",
+      "publicador": "Biblioteca (ejemplo)",
+      "nivel_identidad": "L1-local"
+    },
+    {
+      "paquete": "edu.ejemplo.servicio.calendario",
+      "huellas_sha256": [
+        "FC:38:86:CC:58:A2:89:B1:F4:A8:EE:1F:F4:D4:90:A7:E2:BF:47:C3:AF:8A:7C:10:03:C5:05:3F:13:69:F3:C2"
+      ],
+      "estado": "aprobado",
+      "publicador": "Oficina académica (ejemplo)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "pe.alquilaya.servicio",
+      "huellas_sha256": [
+        "4F:D3:39:76:91:73:0E:0D:C3:74:DF:47:0F:1C:27:12:72:0C:7B:8E:82:DA:2E:36:3C:AF:A9:C8:FB:C8:13:04"
+      ],
+      "estado": "aprobado",
+      "publicador": "AlquilaYa",
+      "nivel_identidad": "L1-verificable"
+    }
+  ]
+}

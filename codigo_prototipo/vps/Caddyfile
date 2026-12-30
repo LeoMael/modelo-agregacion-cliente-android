@@ -1,0 +1,10 @@
+# TLS automático (Let's Encrypt) para el dominio del VPS; HTTP se redirige a HTTPS.
+{$DOMINIO} {
+	encode gzip
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		-Server
+	}
+	reverse_proxy servidor:8080
+}

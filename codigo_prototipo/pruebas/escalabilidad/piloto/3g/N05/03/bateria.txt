@@ -1,0 +1,10 @@
+  Estimated power use (mAh):
+    Capacity: 1000, Computed drain: 0, actual drain: 0
+    Global
+      screen: 0.000855 apps: 0.000855 duration: 20s 520ms 
+      mobile_radio: 0.000250 [energy consumption] apps: 0
+      sensors: 0.0171 apps: 0.0171
+      idle: 0.000570 apps: 0 duration: 20s 520ms 
+      GPU: 0.000167 apps: 0
+    UID 1000: 0.0171 ( sensors=0.0171 (20s 520ms) ) 
+

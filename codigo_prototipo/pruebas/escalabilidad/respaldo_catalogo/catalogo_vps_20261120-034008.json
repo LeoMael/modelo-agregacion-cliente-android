@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "actualizado": "2026-11-19T02:43:44Z",
+  "servicios": [
+    {
+      "paquete": "edu.ejemplo.servicio.biblioteca",
+      "huellas_sha256": [
+        "61:B2:27:EA:59:F4:8E:48:D9:A5:08:12:CD:C8:9D:92:51:ED:5E:46:93:DF:3E:34:2C:94:37:C2:1F:F5:3D:EC"
+      ],
+      "estado": "aprobado",
+      "publicador": "Biblioteca (ejemplo)",
+      "nivel_identidad": "L1-local"
+    },
+    {
+      "paquete": "edu.ejemplo.servicio.calendario",
+      "huellas_sha256": [
+        "FC:38:86:CC:58:A2:89:B1:F4:A8:EE:1F:F4:D4:90:A7:E2:BF:47:C3:AF:8A:7C:10:03:C5:05:3F:13:69:F3:C2"
+      ],
+      "estado": "aprobado",
+      "publicador": "Oficina académica (ejemplo)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "pe.alquilaya.servicio",
+      "huellas_sha256": [
+        "4F:D3:39:76:91:73:0E:0D:C3:74:DF:47:0F:1C:27:12:72:0C:7B:8E:82:DA:2E:36:3C:AF:A9:C8:FB:C8:13:04"
+      ],
+      "estado": "aprobado",
+      "publicador": "AlquilaYa",
+      "nivel_identidad": "L1-verificable"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s01",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s02",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s03",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s04",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s05",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s06",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s07",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s08",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s09",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s10",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s11",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s12",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s13",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s14",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s15",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s16",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s17",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s18",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s19",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s20",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s21",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s22",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s23",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s24",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s25",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s26",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s27",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s28",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s29",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s30",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s31",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s32",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s33",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s34",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s35",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s36",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s37",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s38",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s39",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s40",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s41",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s42",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s43",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s44",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s45",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s46",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s47",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s48",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s49",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "edu.ejemplo.sintetico.s50",
+      "huellas_sha256": [
+        "F6:A4:A2:EF:A0:0F:DA:94:D9:5A:EE:55:4A:0E:DD:E0:F2:3C:48:54:9F:B8:0E:E8:9E:C3:16:BE:82:2F:C5:AF"
+      ],
+      "estado": "aprobado",
+      "publicador": "Publicador sintético (prueba de escalabilidad)",
+      "nivel_identidad": "L0"
+    }
+  ]
+}

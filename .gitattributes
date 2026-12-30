@@ -1,0 +1,2 @@
+# Conserva los archivos byte a byte: los SHA-256 dependen de ello.
+* -text

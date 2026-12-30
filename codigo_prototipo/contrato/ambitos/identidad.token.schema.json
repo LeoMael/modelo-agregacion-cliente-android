@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Datos del ámbito identidad.token",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["token", "tipo", "expira_en"],
+  "properties": {
+    "token": { "type": "string", "description": "JWT firmado (RS256) con aud = id del servicio y sub = id_seudonimo" },
+    "tipo": { "const": "Bearer" },
+    "expira_en": { "type": "integer", "minimum": 1, "description": "segundos" }
+  }
+}

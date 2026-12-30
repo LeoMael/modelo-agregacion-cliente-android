@@ -1,0 +1,150 @@
+diff -ruN a/app/build.gradle.kts b/app/build.gradle.kts
+--- a/app/build.gradle.kts	2026-10-16 04:56:11.581062242 +0000
++++ b/app/build.gradle.kts	2026-10-16 04:56:11.581174796 +0000
+@@ -40,7 +40,6 @@
+     implementation(project(":core"))
+     // Integración convencional: la aplicación depende de cada módulo de funcionalidad.
+     implementation(project(":feature:biblioteca"))
+-    implementation(project(":feature:calendario"))
+     implementation(project(":feature:alquilaya"))
+ 
+     implementation(libs.androidx.core.ktx)
+diff -ruN a/app/src/debug/kotlin/edu/ejemplo/lineabase/prueba/ReceptorSondeo.kt b/app/src/debug/kotlin/edu/ejemplo/lineabase/prueba/ReceptorSondeo.kt
+--- a/app/src/debug/kotlin/edu/ejemplo/lineabase/prueba/ReceptorSondeo.kt	2026-10-16 04:56:11.582300882 +0000
++++ b/app/src/debug/kotlin/edu/ejemplo/lineabase/prueba/ReceptorSondeo.kt	2026-10-16 04:56:11.582519441 +0000
+@@ -27,7 +27,6 @@
+         val alcance = CoroutineScope(Dispatchers.Main)
+         val llamadas = listOf(
+             "biblioteca" to suspend { m.biblioteca.estado() },
+-            "calendario" to suspend { m.calendario.estado() },
+             "alquilaya" to suspend { m.alquilaYa.estado() },
+         ).map { (modulo, estado) ->
+             alcance.launch {
+diff -ruN a/app/src/main/kotlin/edu/ejemplo/lineabase/LineaBaseApp.kt b/app/src/main/kotlin/edu/ejemplo/lineabase/LineaBaseApp.kt
+--- a/app/src/main/kotlin/edu/ejemplo/lineabase/LineaBaseApp.kt	2026-10-16 04:56:11.581608625 +0000
++++ b/app/src/main/kotlin/edu/ejemplo/lineabase/LineaBaseApp.kt	2026-10-16 04:56:11.581876079 +0000
+@@ -3,9 +3,7 @@
+ import android.app.Application
+ import edu.ejemplo.lineabase.alquilaya.AlquilaYa
+ import edu.ejemplo.lineabase.biblioteca.Biblioteca
+-import edu.ejemplo.lineabase.calendario.Calendario
+ import edu.ejemplo.lineabase.core.Institucion
+-import edu.ejemplo.lineabase.core.Medicion
+ import edu.ejemplo.lineabase.core.ModoDePrueba
+ 
+ /**
+@@ -27,15 +25,5 @@
+ class Modulos(app: Application) {
+     val institucion = Institucion(app, BuildConfig.URL_VPS)
+     val biblioteca = Biblioteca(app, institucion, BuildConfig.URL_VPS + "biblioteca/")
+-    val calendario = Calendario(app, institucion)
+     val alquilaYa = AlquilaYa(app, institucion, BuildConfig.URL_VPS + "alquilaya/")
+-
+-    init {
+-        // Comunicación AlquilaYa → Calendario: llamada directa entre módulos, cableada aquí.
+-        alquilaYa.alAgendar = { v ->
+-            Medicion.registrar("evento_publicado", mapOf("nombre" to "alquilaya.visita.agendada", "destinos" to 1))
+-            calendario.agregarVisita(v.fecha, v.hora, v.direccion)
+-            Medicion.registrar("evento_recibido", mapOf("servicio" to Calendario.MODULO, "nombre" to "alquilaya.visita.agendada"))
+-        }
+-    }
+ }
+diff -ruN a/app/src/main/kotlin/edu/ejemplo/lineabase/MainActivity.kt b/app/src/main/kotlin/edu/ejemplo/lineabase/MainActivity.kt
+--- a/app/src/main/kotlin/edu/ejemplo/lineabase/MainActivity.kt	2026-10-16 04:56:11.582005111 +0000
++++ b/app/src/main/kotlin/edu/ejemplo/lineabase/MainActivity.kt	2026-10-16 04:56:11.582066141 +0000
+@@ -1,6 +1,5 @@
+ package edu.ejemplo.lineabase
+ 
+-import android.content.Context
+ import android.os.Bundle
+ import androidx.activity.ComponentActivity
+ import androidx.activity.compose.BackHandler
+@@ -31,19 +30,17 @@
+ import androidx.compose.runtime.rememberCoroutineScope
+ import androidx.compose.runtime.setValue
+ import androidx.compose.ui.Modifier
+-import androidx.compose.ui.platform.LocalContext
+ import androidx.compose.ui.text.input.PasswordVisualTransformation
+ import androidx.compose.ui.unit.dp
+ import edu.ejemplo.lineabase.alquilaya.AlquilaYaPantalla
+ import edu.ejemplo.lineabase.biblioteca.BibliotecaPantalla
+-import edu.ejemplo.lineabase.calendario.CalendarioPantalla
+ import edu.ejemplo.lineabase.core.Tarea
+ import kotlinx.coroutines.Dispatchers
+ import kotlinx.coroutines.launch
+ import kotlinx.coroutines.withContext
+ 
+ /** Navegación de la línea base: cada pantalla de servicio está escrita aquí por su nombre. */
+-private enum class Pantalla { INICIO, BIBLIOTECA, CALENDARIO, ALQUILAYA }
++private enum class Pantalla { INICIO, BIBLIOTECA, ALQUILAYA }
+ 
+ class MainActivity : ComponentActivity() {
+     override fun onCreate(savedInstanceState: Bundle?) {
+@@ -65,7 +62,6 @@
+     when (pantalla) {
+         Pantalla.INICIO -> Principal(m, abrir = { pantalla = it }, alCerrarSesion = { m.institucion.cerrarSesion(); conSesion = false })
+         Pantalla.BIBLIOTECA -> BibliotecaPantalla(m.biblioteca, m.institucion.sesion?.nombre ?: "")
+-        Pantalla.CALENDARIO -> CalendarioPantalla(m.calendario)
+         Pantalla.ALQUILAYA -> AlquilaYaPantalla(m.alquilaYa)
+     }
+ }
+@@ -95,15 +91,10 @@
+ private fun Principal(m: Modulos, abrir: (Pantalla) -> Unit, alCerrarSesion: () -> Unit) {
+     var tareas by remember { mutableStateOf<List<Tarea>>(emptyList()) }
+     var aviso by remember { mutableStateOf<String?>(null) }
+-    val contexto = LocalContext.current
+-    val alcance = rememberCoroutineScope()
+ 
+     LaunchedEffect(Unit) {
+         val r = withContext(Dispatchers.IO) { m.institucion.tareas() }
+-        if (r == null) aviso = "Sin conexión con el aula virtual." else {
+-            tareas = r
+-            avisarTareasNuevas(contexto, m, r)
+-        }
++        if (r == null) aviso = "Sin conexión con el aula virtual." else tareas = r
+     }
+ 
+     LazyColumn(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+@@ -121,10 +112,9 @@
+         // Menú: un botón por módulo.
+         item { Spacer(Modifier.height(8.dp)); Text("Servicios", style = MaterialTheme.typography.titleMedium) }
+         item { OutlinedButton(onClick = { abrir(Pantalla.BIBLIOTECA) }, modifier = Modifier.fillMaxWidth()) { Text("Biblioteca") } }
+-        item { OutlinedButton(onClick = { abrir(Pantalla.CALENDARIO) }, modifier = Modifier.fillMaxWidth()) { Text("Calendario académico") } }
+         item { OutlinedButton(onClick = { abrir(Pantalla.ALQUILAYA) }, modifier = Modifier.fillMaxWidth()) { Text("AlquilaYa") } }
+ 
+-        // Tareas del aula con la acción del módulo Calendario.
++        // Tareas del aula.
+         item { Spacer(Modifier.height(8.dp)); Text("Tareas del aula virtual", style = MaterialTheme.typography.titleMedium) }
+         aviso?.let { a -> item { Text(a, color = MaterialTheme.colorScheme.error) } }
+         items(tareas, key = { it.id }) { t ->
+@@ -132,9 +122,6 @@
+                 Column(Modifier.padding(12.dp)) {
+                     Text(t.titulo, style = MaterialTheme.typography.titleSmall)
+                     Text("${t.curso} · entrega ${t.entrega}")
+-                    TextButton(onClick = {
+-                        alcance.launch { aviso = withContext(Dispatchers.IO) { m.calendario.agregarTarea(t.id) } }
+-                    }) { Text("Agregar al calendario") }
+                 }
+             }
+         }
+@@ -151,11 +138,3 @@
+         }
+     }
+ }
+-
+-/** Equivalente de aula.tarea.creada: la aplicación llama directamente al módulo Calendario. */
+-private fun avisarTareasNuevas(contexto: Context, m: Modulos, tareas: List<Tarea>) {
+-    val prefs = contexto.getSharedPreferences("tareas", Context.MODE_PRIVATE)
+-    val conocidas = prefs.getStringSet("conocidas", null)
+-    if (conocidas != null) tareas.filter { it.id !in conocidas }.forEach { m.calendario.agregarTareaNueva(it.titulo, it.entrega) }
+-    prefs.edit().putStringSet("conocidas", tareas.map { it.id }.toSet()).apply()
+-}
+diff -ruN a/settings.gradle.kts b/settings.gradle.kts
+--- a/settings.gradle.kts	2026-10-16 04:56:11.580901875 +0000
++++ b/settings.gradle.kts	2026-10-16 04:56:11.580970088 +0000
+@@ -22,5 +22,4 @@
+ include(":app")
+ include(":core")
+ include(":feature:biblioteca")
+-include(":feature:calendario")
+ include(":feature:alquilaya")

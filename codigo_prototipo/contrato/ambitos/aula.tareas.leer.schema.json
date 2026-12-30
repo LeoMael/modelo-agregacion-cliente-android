@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Datos del ámbito aula.tareas.leer",
+  "description": "Con referencia: una tarea en 'tareas' (lista de un elemento). Sin referencia: todas las tareas pendientes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["tareas"],
+  "properties": {
+    "tareas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "titulo", "entrega", "curso"],
+        "properties": {
+          "id": { "type": "string" },
+          "titulo": { "type": "string" },
+          "entrega": { "type": "string", "format": "date" },
+          "curso": { "type": "string" },
+          "descripcion": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evento aula.tarea.creada (lo publica el núcleo)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "titulo", "entrega"],
+  "properties": {
+    "id": { "type": "string" },
+    "titulo": { "type": "string" },
+    "entrega": { "type": "string", "format": "date" }
+  }
+}

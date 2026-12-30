@@ -1,0 +1,15 @@
+orden,paso,accion,filas_entrada,filas_salida,excluidas,marcadas,motivo
+1,1. Lectura,leer datos/crudos/B4_resultados_brutos.csv sin modificarlo,1321,1321,0,0,"Una fila por ejecución; en reposo, una por servicio y otra con el total"
+2,2. Recodificación,configuracion → O1/O2; fallar-a…d → escenario + tipo_fallo,1321,1321,0,0,Una variable por columna (tidy)
+3,3. Exclusión,quitar las ejecuciones inválidas,1321,1320,1,0,"E-O2-fallar-b-alquilaya-20: registro_perdido,fallo_no_aplicado. Criterio fijado antes de medir (v7, 3.10): falló el instrumento, no el sistema. Se repitió con el mismo número y la repetición sí se analiza"
+4,4. Formato largo,una fila por medida de cada ejecución válida,1320,2850,0,0,"Las celdas vacías del crudo son «no aplica» (cada escenario mide solo lo suyo), no datos perdidos: 0 faltantes en las medidas que sí corresponden"
+5,5. Anomalías,marcar atípicos en incorporar_total,180,180,0,18,"18 de 180 valores fuera de 1,5 RIC en su grupo; se conservan (son ejecuciones válidas)"
+6,5. Anomalías,marcar atípicos en retirar_total,180,180,0,9,"9 de 180 valores fuera de 1,5 RIC en su grupo; se conservan (son ejecuciones válidas)"
+7,5. Anomalías,marcar atípicos en comunicar_entrega,60,60,0,1,"1 de 60 valores fuera de 1,5 RIC en su grupo; se conservan (son ejecuciones válidas)"
+8,5. Anomalías,marcar atípicos en responder_estado,180,180,0,11,"11 de 180 valores fuera de 1,5 RIC en su grupo; se conservan (son ejecuciones válidas)"
+9,5. Anomalías,marcar atípicos en memoria_total,60,60,0,10,"10 de 60 valores fuera de 1,5 RIC en su grupo; se conservan (son ejecuciones válidas)"
+10,5. Anomalías,marcar atípicos en memoria_servicio,90,90,0,6,"6 de 90 valores fuera de 1,5 RIC en su grupo; se conservan (son ejecuciones válidas)"
+11,5. Anomalías,marcar atípicos en incorporar_descubrimiento,90,90,0,1,"1 de 90 valores fuera de 1,5 RIC en su grupo; se conservan (son ejecuciones válidas)"
+12,5. Anomalías,marcar atípicos en retirar_descubrimiento,90,90,0,6,"6 de 90 valores fuera de 1,5 RIC en su grupo; se conservan (son ejecuciones válidas)"
+13,6. Total de exclusiones,resumen,1321,1320,1,0,"1 de 1321 filas excluidas, solo por fallo del instrumento; ningún valor imputado, recortado ni transformado"
+14,7. Análisis,B5_resultados.csv y B5_sensibilidad.csv,2850,64,0,0,"numpy default_rng(20261117), 5000 remuestras; 19 estimaciones y 45 análisis de sensibilidad"

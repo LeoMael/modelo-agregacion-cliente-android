@@ -1,0 +1,33 @@
+{
+  "contract_version": "0.2",
+  "id": "edu.ejemplo.servicio.biblioteca",
+  "nombre": "Biblioteca",
+  "version": "1.0.0",
+  "publicador": {
+    "nombre": "Biblioteca (ejemplo)",
+    "tipo": "institucional"
+  },
+  "puntos_de_extension": [
+    {
+      "tipo": "menu",
+      "titulo": "Biblioteca",
+      "activity": ".MainActivity"
+    },
+    {
+      "tipo": "tarjeta",
+      "id": "prestamos_por_vencer"
+    }
+  ],
+  "ambitos": [
+    {
+      "ambito": "identidad.basica",
+      "motivo": "Mostrar tus préstamos de libros"
+    }
+  ],
+  "red": {
+    "requiere_internet": true,
+    "dominios": [
+      "2-25-131-217.sslip.io"
+    ]
+  }
+}

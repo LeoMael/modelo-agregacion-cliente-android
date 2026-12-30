@@ -1,0 +1,24 @@
+--------- beginning of main
+         1795058570.528  4997  4997 I MEDICION: {"evento":"marca_script","fase":"inicio","id":"E-ESC-3g-N01-C01"}
+         1795058571.310  5003  5020 I MEDICION: {"t_ns":387723008100,"evento":"descubrimiento_inicio"}
+         1795058571.446  5003  5020 I MEDICION: {"t_ns":387887898600,"evento":"descubrimiento_fin","registrados":2,"rechazados":0,"retirados":0,"paquetes":"edu.ejemplo.sintetico.s01,pe.alquilaya.servicio","rechazos":""}
+         1795058571.449  5003  5022 I MEDICION: {"t_ns":387890769100,"evento":"descubrimiento_inicio"}
+         1795058571.496  5003  5022 I MEDICION: {"t_ns":387937968000,"evento":"descubrimiento_fin","registrados":2,"rechazados":0,"retirados":0,"paquetes":"edu.ejemplo.sintetico.s01,pe.alquilaya.servicio","rechazos":""}
+         1795058576.069  5003  5003 I MEDICION: {"t_ns":392511110100,"evento":"sondeo_inicio","id":"E-ESC-3g-N01-C01-s1","pid":5003}
+         1795058576.472  5003  5003 I MEDICION: {"t_ns":392913712900,"evento":"servicio_activo","servicio":"edu.ejemplo.sintetico.s01"}
+         1795058576.477  5003  5003 I MEDICION: {"t_ns":392919097900,"evento":"servicio_activo","servicio":"pe.alquilaya.servicio"}
+         1795058576.616  5003  5003 I MEDICION: {"t_ns":393057767500,"evento":"pedido_a_servicio","servicio":"edu.ejemplo.sintetico.s01","op":"ESTADO","estado":"OK","codigo":null,"duracion_ns":528911900}
+         1795058576.616  5003  5003 I MEDICION: {"t_ns":393058466900,"evento":"sondeo_servicio","id":"E-ESC-3g-N01-C01-s1","servicio":"edu.ejemplo.sintetico.s01","resultado":"OK","duracion_ns":529637900}
+         1795058576.617  5003  5003 I MEDICION: {"t_ns":393059216600,"evento":"pedido_a_servicio","servicio":"pe.alquilaya.servicio","op":"ESTADO","estado":"OK","codigo":null,"duracion_ns":542753900}
+         1795058576.617  5003  5003 I MEDICION: {"t_ns":393059498000,"evento":"sondeo_servicio","id":"E-ESC-3g-N01-C01-s1","servicio":"pe.alquilaya.servicio","resultado":"OK","duracion_ns":543598500}
+         1795058576.928  5003  5077 I MEDICION: {"t_ns":393369817100,"evento":"evento_publicado","nombre":"alquilaya.visita.agendada","destinos":1}
+         1795058576.930  5003  5077 I MEDICION: {"t_ns":393371983800,"evento":"pedido_de_servicio","servicio":"pe.alquilaya.servicio","op":"PUBLICAR_EVENTO","ambito":null,"nombre_evento":"alquilaya.visita.agendada","codigo":null,"duracion_ns":17845900}
+         1795058576.936  5043  5043 I MEDICION: {"t_ns":393378418400,"evento":"evento_recibido","servicio":"edu.ejemplo.sintetico.s01","nombre":"alquilaya.visita.agendada"}
+         1795058576.958  5042  5042 I MEDICION: {"t_ns":393399755900,"evento":"publicacion_de_prueba","id":"E-ESC-3g-N01-C01","servicio":"pe.alquilaya.servicio","ok":true,"codigo":"","duracion_ns":69753600}
+         1795058577.015  5003  5003 I MEDICION: {"t_ns":393456958900,"evento":"pedido_a_servicio","servicio":"edu.ejemplo.sintetico.s01","op":"EVENTO","estado":"OK","codigo":null,"duracion_ns":85249700}
+         1795058615.736  5003  5003 I MEDICION: {"t_ns":432177652600,"evento":"sondeo_inicio","id":"E-ESC-3g-N01-C01-s2","pid":5003}
+         1795058615.742  5003  5003 I MEDICION: {"t_ns":432184024400,"evento":"pedido_a_servicio","servicio":"pe.alquilaya.servicio","op":"ESTADO","estado":"OK","codigo":null,"duracion_ns":4802900}
+         1795058615.743  5003  5003 I MEDICION: {"t_ns":432184705000,"evento":"sondeo_servicio","id":"E-ESC-3g-N01-C01-s2","servicio":"pe.alquilaya.servicio","resultado":"OK","duracion_ns":5380200}
+         1795058615.746  5003  5003 I MEDICION: {"t_ns":432187987800,"evento":"pedido_a_servicio","servicio":"edu.ejemplo.sintetico.s01","op":"ESTADO","estado":"OK","codigo":null,"duracion_ns":7359000}
+         1795058615.747  5003  5003 I MEDICION: {"t_ns":432188266000,"evento":"sondeo_servicio","id":"E-ESC-3g-N01-C01-s2","servicio":"edu.ejemplo.sintetico.s01","resultado":"OK","duracion_ns":7661400}
+         1795058615.889  5266  5266 I MEDICION: {"evento":"marca_script","fase":"fin","id":"E-ESC-3g-N01-C01"}

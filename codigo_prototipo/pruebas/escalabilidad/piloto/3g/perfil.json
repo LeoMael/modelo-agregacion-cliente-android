@@ -1,0 +1,19 @@
+{
+  "perfil_gb": 3,
+  "avd": "esc_api35_3g",
+  "inicio": "2026-11-18T22:22:41-05:00",
+  "catalogo": "local",
+  "sesion": false,
+  "commit_nucleo": "482728314f12a7601b11ef6c2db9ac61d5a6ec69",
+  "sha256_apk_nucleo": "a6d746e6543e739390ae87fb9fc732669a7efbca2ded80630e817083c56af913",
+  "niveles": "1 5 10",
+  "repeticiones": 3,
+  "calentamiento": 1,
+  "ventana_s": 20,
+  "asentar_s": 15,
+  "emulador": "Android emulator version 37.2.13.0",
+  "android": 15,
+  "dispositivo": "sdk_gphone64_x86_64",
+  "memtotal_kb": 3048052,
+  "nucleos": 4
+}

@@ -1,0 +1,92 @@
+diff -ruN a/app/build.gradle.kts b/app/build.gradle.kts
+--- a/app/build.gradle.kts	2026-10-16 04:56:11.573132611 +0000
++++ b/app/build.gradle.kts	2026-10-16 04:56:11.573234982 +0000
+@@ -39,7 +39,6 @@
+ dependencies {
+     implementation(project(":core"))
+     // Integración convencional: la aplicación depende de cada módulo de funcionalidad.
+-    implementation(project(":feature:biblioteca"))
+     implementation(project(":feature:calendario"))
+     implementation(project(":feature:alquilaya"))
+ 
+diff -ruN a/app/src/debug/kotlin/edu/ejemplo/lineabase/prueba/ReceptorSondeo.kt b/app/src/debug/kotlin/edu/ejemplo/lineabase/prueba/ReceptorSondeo.kt
+--- a/app/src/debug/kotlin/edu/ejemplo/lineabase/prueba/ReceptorSondeo.kt	2026-10-16 04:56:11.574818860 +0000
++++ b/app/src/debug/kotlin/edu/ejemplo/lineabase/prueba/ReceptorSondeo.kt	2026-10-16 04:56:11.575204031 +0000
+@@ -26,7 +26,6 @@
+         val pendiente = goAsync()
+         val alcance = CoroutineScope(Dispatchers.Main)
+         val llamadas = listOf(
+-            "biblioteca" to suspend { m.biblioteca.estado() },
+             "calendario" to suspend { m.calendario.estado() },
+             "alquilaya" to suspend { m.alquilaYa.estado() },
+         ).map { (modulo, estado) ->
+diff -ruN a/app/src/main/kotlin/edu/ejemplo/lineabase/LineaBaseApp.kt b/app/src/main/kotlin/edu/ejemplo/lineabase/LineaBaseApp.kt
+--- a/app/src/main/kotlin/edu/ejemplo/lineabase/LineaBaseApp.kt	2026-10-16 04:56:11.573616322 +0000
++++ b/app/src/main/kotlin/edu/ejemplo/lineabase/LineaBaseApp.kt	2026-10-16 04:56:11.573915899 +0000
+@@ -2,7 +2,6 @@
+ 
+ import android.app.Application
+ import edu.ejemplo.lineabase.alquilaya.AlquilaYa
+-import edu.ejemplo.lineabase.biblioteca.Biblioteca
+ import edu.ejemplo.lineabase.calendario.Calendario
+ import edu.ejemplo.lineabase.core.Institucion
+ import edu.ejemplo.lineabase.core.Medicion
+@@ -26,7 +25,6 @@
+ 
+ class Modulos(app: Application) {
+     val institucion = Institucion(app, BuildConfig.URL_VPS)
+-    val biblioteca = Biblioteca(app, institucion, BuildConfig.URL_VPS + "biblioteca/")
+     val calendario = Calendario(app, institucion)
+     val alquilaYa = AlquilaYa(app, institucion, BuildConfig.URL_VPS + "alquilaya/")
+ 
+diff -ruN a/app/src/main/kotlin/edu/ejemplo/lineabase/MainActivity.kt b/app/src/main/kotlin/edu/ejemplo/lineabase/MainActivity.kt
+--- a/app/src/main/kotlin/edu/ejemplo/lineabase/MainActivity.kt	2026-10-16 04:56:11.574148756 +0000
++++ b/app/src/main/kotlin/edu/ejemplo/lineabase/MainActivity.kt	2026-10-16 04:56:11.574263638 +0000
+@@ -35,7 +35,6 @@
+ import androidx.compose.ui.text.input.PasswordVisualTransformation
+ import androidx.compose.ui.unit.dp
+ import edu.ejemplo.lineabase.alquilaya.AlquilaYaPantalla
+-import edu.ejemplo.lineabase.biblioteca.BibliotecaPantalla
+ import edu.ejemplo.lineabase.calendario.CalendarioPantalla
+ import edu.ejemplo.lineabase.core.Tarea
+ import kotlinx.coroutines.Dispatchers
+@@ -43,7 +42,7 @@
+ import kotlinx.coroutines.withContext
+ 
+ /** Navegación de la línea base: cada pantalla de servicio está escrita aquí por su nombre. */
+-private enum class Pantalla { INICIO, BIBLIOTECA, CALENDARIO, ALQUILAYA }
++private enum class Pantalla { INICIO, CALENDARIO, ALQUILAYA }
+ 
+ class MainActivity : ComponentActivity() {
+     override fun onCreate(savedInstanceState: Bundle?) {
+@@ -64,7 +63,6 @@
+     BackHandler(enabled = pantalla != Pantalla.INICIO) { pantalla = Pantalla.INICIO }
+     when (pantalla) {
+         Pantalla.INICIO -> Principal(m, abrir = { pantalla = it }, alCerrarSesion = { m.institucion.cerrarSesion(); conSesion = false })
+-        Pantalla.BIBLIOTECA -> BibliotecaPantalla(m.biblioteca, m.institucion.sesion?.nombre ?: "")
+         Pantalla.CALENDARIO -> CalendarioPantalla(m.calendario)
+         Pantalla.ALQUILAYA -> AlquilaYaPantalla(m.alquilaYa)
+     }
+@@ -115,12 +113,10 @@
+         }
+         // Tarjetas: una línea por módulo, escrita a mano.
+         item { Text("Inicio", style = MaterialTheme.typography.titleMedium) }
+-        item { TarjetaFija("Biblioteca", m.biblioteca.tarjeta().titulo, m.biblioteca.tarjeta().texto) }
+         item { TarjetaFija("AlquilaYa", m.alquilaYa.tarjeta().titulo, m.alquilaYa.tarjeta().texto) }
+ 
+         // Menú: un botón por módulo.
+         item { Spacer(Modifier.height(8.dp)); Text("Servicios", style = MaterialTheme.typography.titleMedium) }
+-        item { OutlinedButton(onClick = { abrir(Pantalla.BIBLIOTECA) }, modifier = Modifier.fillMaxWidth()) { Text("Biblioteca") } }
+         item { OutlinedButton(onClick = { abrir(Pantalla.CALENDARIO) }, modifier = Modifier.fillMaxWidth()) { Text("Calendario académico") } }
+         item { OutlinedButton(onClick = { abrir(Pantalla.ALQUILAYA) }, modifier = Modifier.fillMaxWidth()) { Text("AlquilaYa") } }
+ 
+diff -ruN a/settings.gradle.kts b/settings.gradle.kts
+--- a/settings.gradle.kts	2026-10-16 04:56:11.572797848 +0000
++++ b/settings.gradle.kts	2026-10-16 04:56:11.572931290 +0000
+@@ -21,6 +21,5 @@
+ rootProject.name = "linea-base"
+ include(":app")
+ include(":core")
+-include(":feature:biblioteca")
+ include(":feature:calendario")
+ include(":feature:alquilaya")

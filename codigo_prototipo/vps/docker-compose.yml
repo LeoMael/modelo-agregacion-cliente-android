@@ -1,0 +1,35 @@
+# Despliegue del entorno simulado en el VPS.
+#   servidor: Ktor en la red interna (el puerto 8080 no se publica).
+#   proxy:    Caddy termina TLS con certificados de Let's Encrypt y los renueva solo.
+services:
+  servidor:
+    build: ./servidor
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      URL_PUBLICA: "https://${DOMINIO}/"
+      RUTA_CATALOGO: /config/catalogo.json
+    volumes:
+      - ./config/catalogo.json:/config/catalogo.json:ro
+      - secretos:/secretos
+    expose:
+      - "8080"
+
+  proxy:
+    image: docker.io/library/caddy:2
+    restart: unless-stopped
+    depends_on: [servidor]
+    environment:
+      DOMINIO: "${DOMINIO}"
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_datos:/data
+      - caddy_config:/config
+
+volumes:
+  secretos:      # clave privada de firma de los JWT (persistente; respaldarla)
+  caddy_datos:   # certificados TLS
+  caddy_config:

@@ -1,0 +1,14 @@
+4
+cpu  4844 4189 45800 256972 1396 2 2068 0 0 0
+edu.ejemplo.nucleo 7949 112 348 0
+pe.alquilaya.servicio 7988 19 83 100
+edu.ejemplo.sintetico.s01 7989 25 65 100
+edu.ejemplo.sintetico.s02 7990 28 69 100
+edu.ejemplo.sintetico.s03 7991 25 66 100
+edu.ejemplo.sintetico.s04 7992 26 64 100
+edu.ejemplo.sintetico.s05 7993 31 65 100
+edu.ejemplo.sintetico.s06 7994 21 75 100
+edu.ejemplo.sintetico.s07 8007 20 75 100
+edu.ejemplo.sintetico.s08 8031 13 73 100
+edu.ejemplo.sintetico.s09 8052 21 72 100
+edu.ejemplo.sintetico.s10 8102 22 70 100

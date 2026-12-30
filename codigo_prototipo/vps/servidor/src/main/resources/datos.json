@@ -1,0 +1,28 @@
+{
+  "estudiantes": [
+    {
+      "id": "E-001", "usuario": "ana", "clave": "ana1234", "nombre": "Ana Quispe",
+      "cursos": [{"id": "C-01", "nombre": "Física II"}, {"id": "C-02", "nombre": "Ingeniería de Software"}],
+      "tareas": [
+        {"id": "T-101", "titulo": "Informe de laboratorio", "entrega": "2026-11-03", "curso": "Física II", "descripcion": "Entregar en PDF"},
+        {"id": "T-102", "titulo": "Diagrama de componentes", "entrega": "2026-11-07", "curso": "Ingeniería de Software"}
+      ],
+      "prestamos": [
+        {"titulo": "Física universitaria, vol. 2", "vence": "2026-10-18"},
+        {"titulo": "Arquitectura de software en la práctica", "vence": "2026-11-20"}
+      ]
+    },
+    {
+      "id": "E-002", "usuario": "luis", "clave": "luis1234", "nombre": "Luis Mamani",
+      "cursos": [{"id": "C-03", "nombre": "Cálculo I"}],
+      "tareas": [
+        {"id": "T-201", "titulo": "Práctica de límites", "entrega": "2026-11-04", "curso": "Cálculo I"}
+      ],
+      "prestamos": []
+    }
+  ],
+  "cuartos": [
+    {"id": "Q-1", "titulo": "Cuarto amoblado cerca de la universidad", "direccion": "Jr. Ejemplo 123", "precio": 350, "publicado": "2026-10-12"},
+    {"id": "Q-2", "titulo": "Habitación con baño propio", "direccion": "Av. Muestra 456", "precio": 450, "publicado": "2026-10-14"}
+  ]
+}

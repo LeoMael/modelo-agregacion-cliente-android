@@ -1,0 +1,23 @@
+{
+  "id": "E-ESC-3g-N05-01",
+  "perfil_gb": 3,
+  "avd": "esc_api35_3g",
+  "n_sinteticos": 5,
+  "repeticion": 1,
+  "calentamiento": false,
+  "fecha": "2026-11-18T22:27:52-05:00",
+  "catalogo": "local",
+  "sesion": false,
+  "commit_nucleo": "482728314f12a7601b11ef6c2db9ac61d5a6ec69",
+  "sha256_apk_nucleo": "a6d746e6543e739390ae87fb9fc732669a7efbca2ded80630e817083c56af913",
+  "procesos_modelo_vivos_al_inicio": 0,
+  "tiempo_descubrimiento_host_ms": 2721,
+  "ventana_s": 20,
+  "asentar_s": 15,
+  "espera_agotada_descubrimiento": false,
+  "espera_agotada_activacion": false,
+  "espera_agotada_evento": false,
+  "espera_agotada_recuperacion": false,
+  "invalida": false,
+  "causa": ""
+}

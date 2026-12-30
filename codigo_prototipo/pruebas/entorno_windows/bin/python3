@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# «python3» para los scripts compartidos (escenarios, medir_todo.sh) en Windows: en Git Bash,
+# python3 es el atajo de la Tienda de Microsoft. config.sh pone esta carpeta primero en el PATH y
+# fija PYTHON con el intérprete real.
+exec "${PYTHON:?Falta PYTHON: cargue pruebas/entorno_windows/config.sh}" "$@"

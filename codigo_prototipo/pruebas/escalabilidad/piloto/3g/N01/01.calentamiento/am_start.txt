@@ -1,0 +1,7 @@
+Starting: Intent { cmp=edu.ejemplo.nucleo/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: edu.ejemplo.nucleo/.ui.MainActivity
+TotalTime: 2167
+WaitTime: 2169
+Complete

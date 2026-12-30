@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "actualizado": "2026-10-16T00:00:00Z",
+  "servicios": [
+    {
+      "paquete": "edu.ejemplo.servicio.biblioteca",
+      "huellas_sha256": ["00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:01"],
+      "estado": "aprobado",
+      "publicador": "Biblioteca (ejemplo)",
+      "nivel_identidad": "L1-local"
+    },
+    {
+      "paquete": "edu.ejemplo.servicio.calendario",
+      "huellas_sha256": ["00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:01"],
+      "estado": "aprobado",
+      "publicador": "Oficina académica (ejemplo)",
+      "nivel_identidad": "L0"
+    },
+    {
+      "paquete": "pe.alquilaya.servicio",
+      "huellas_sha256": ["00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:02"],
+      "estado": "aprobado",
+      "publicador": "AlquilaYa",
+      "nivel_identidad": "L1-verificable"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+codigo,fecha,configuracion,escenario,caso,repeticion,commit_nucleo,commit_servicio,lineas_nucleo,recompilo_nucleo,interacciones_registradas,interacciones_observadas,nucleo_operativo,demas_operativos,resultado,codigo_error,tiempo_ms,tiempo_total_host_ms,tiempo_descubrimiento_ms,memoria_mb,invalida,causa,observaciones

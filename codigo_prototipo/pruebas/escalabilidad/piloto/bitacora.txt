@@ -1,0 +1,29 @@
+
+[1mPrueba de escalabilidad (2026-11-18 22:07): perfiles 3 GB · N = 1 5 10 · 1 + 3 ciclos[0m
+  [33m![0m Catálogo: copia guardada del núcleo (catalogo/catalogo_escalabilidad.json) con la red del núcleo bloqueada
+
+[1mPerfil 3 GB (esc_api35_3g) — 22:07[0m
+  [32m✓[0m esc_api35_3g iniciado en 50 s (Android 15, 2976 MB visibles)
+nucleo: no se pudo iniciar sesión (textos: ['', '', '', '', '', '', 'Aplicación base', 'Inicio de sesión simulado (datos ficticios del servidor de pruebas).', 'ana', 'Usuario', '•••••••', 'Clave'])
+
+[1mPrueba de escalabilidad (2026-11-18 22:16): perfiles 3 GB · N = 1 5 10 · 1 + 3 ciclos[0m
+  [33m![0m Catálogo: copia guardada del núcleo (catalogo/catalogo_escalabilidad.json) con la red del núcleo bloqueada
+
+[1mPerfil 3 GB (esc_api35_3g) — 22:16[0m
+  [32m✓[0m esc_api35_3g iniciado en 50 s (Android 15, 2976 MB visibles)
+nucleo: no se pudo iniciar sesión (textos: ['', '', '', '', '', '', 'Aplicación base', 'Inicio de sesión simulado (datos ficticios del servidor de pruebas).', 'ana', 'Usuario', '•••••••', 'Clave'])
+  [33m![0m Sin sesión (¿VPS caído?): se mide con la app base en la pantalla de inicio de sesión
+D:/UNAP/TESIS/Borrador_tesis_GITHUB/Borrado_Tesis_Modelo_Arquitectonico/06_prototipo/pruebas/escalabilidad/_generado/catalogo.xml: 1 file pushed, 0 skipped. 2.4 MB/s (22911 bytes in 0.009s)
+D:/UNAP/TESIS/Borrador_tesis_GITHUB/Borrado_Tesis_Modelo_Arquitectonico/06_prototipo/pruebas/escalabilidad/_generado/esc_cpu.sh: 1 file pushed, 0 skipped. 1.1 MB/s (310 bytes in 0.000s)
+  → 3 GB · N = 1 (22:22)
+  → 3 GB · N = 5 (22:26)
+  → 3 GB · N = 10 (22:29)
+  [32m✓[0m Perfil 3 GB terminado (22:33)
+
+[1mAnálisis[0m
+  12 ciclos (9 válidos medidos) · 3 grupos perfil × N
+  3 GB · N =  1: descubr.   189.7 ms · PSS modelo   141.0 MB · evento máx.    5.8 ms · LMK 0 · fallos 0/3
+  3 GB · N =  5: descubr.   232.1 ms · PSS modelo   308.7 MB · evento máx.   76.0 ms · LMK 0 · fallos 0/3
+  3 GB · N = 10: descubr.   276.0 ms · PSS modelo   516.7 MB · evento máx.  247.6 ms · LMK 0 · fallos 0/3
+  Saturación 3 GB: > 10
+  [32m✓[0m Resultados en 06_prototipo/pruebas/escalabilidad/piloto

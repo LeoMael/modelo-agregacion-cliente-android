@@ -1,0 +1,46 @@
+medida,unidad,analisis,diferencia_O2_O1,ic_inf,ic_sup,conserva_signo,cambia_la_conclusion,cambio_vs_principal_pct,detalle
+incorporar_total,s,A0 principal,-2.527,-2.57,-2.484,Sí,—,0,"Diferencia de medias, Welch, todas las válidas"
+incorporar_total,s,A1 sin atípicos,-2.501,-2.542,-2.46,Sí,No,1.02,Quita 1 valores de O1 y 17 de O2 (Tukey)
+incorporar_total,s,A2 sin las 5 primeras repeticiones,-2.508,-2.549,-2.466,Sí,No,0.76,Comprueba un arranque en frío que el calentamiento no hubiera absorbido
+incorporar_total,s,A3 medianas,-2.474,-2.505,-2.458,Sí,No,2.12,"Bootstrap percentil, estratificado por caso"
+incorporar_total,s,A4 bootstrap por bloques de 5,-2.527,-2.579,-2.483,Sí,No,0,Admite dependencia entre repeticiones consecutivas
+incorporar_total,s,"A5 unidad = caso (n = 3, pareado)",-2.527,-2.801,-2.253,Sí,No,0,Evita la pseudorreplicación: 3 casos y no 90 ejecuciones
+incorporar_total,s,A6 solo alquilaya,-2.544,-2.599,-2.49,Sí,No,-0.68,Un caso a la vez
+incorporar_total,s,A6 solo biblioteca,-2.628,-2.709,-2.547,Sí,No,-3.98,Un caso a la vez
+incorporar_total,s,A6 solo calendario,-2.409,-2.459,-2.359,Sí,No,4.66,Un caso a la vez
+retirar_total,s,A0 principal,-3.123,-3.151,-3.095,Sí,—,0,"Diferencia de medias, Welch, todas las válidas"
+retirar_total,s,A1 sin atípicos,-3.12,-3.148,-3.092,Sí,No,0.1,Quita 4 valores de O1 y 5 de O2 (Tukey)
+retirar_total,s,A2 sin las 5 primeras repeticiones,-3.126,-3.158,-3.094,Sí,No,-0.09,Comprueba un arranque en frío que el calentamiento no hubiera absorbido
+retirar_total,s,A3 medianas,-3.101,-3.131,-3.075,Sí,No,0.73,"Bootstrap percentil, estratificado por caso"
+retirar_total,s,A4 bootstrap por bloques de 5,-3.123,-3.147,-3.1,Sí,No,0,Admite dependencia entre repeticiones consecutivas
+retirar_total,s,"A5 unidad = caso (n = 3, pareado)",-3.123,-3.289,-2.958,Sí,No,0,Evita la pseudorreplicación: 3 casos y no 90 ejecuciones
+retirar_total,s,A6 solo alquilaya,-3.199,-3.249,-3.149,Sí,No,-2.43,Un caso a la vez
+retirar_total,s,A6 solo biblioteca,-3.074,-3.124,-3.024,Sí,No,1.58,Un caso a la vez
+retirar_total,s,A6 solo calendario,-3.097,-3.137,-3.057,Sí,No,0.84,Un caso a la vez
+comunicar_entrega,ms,A0 principal,1.896,1.672,2.12,Sí,—,0,"Diferencia de medias, Welch, todas las válidas"
+comunicar_entrega,ms,A1 sin atípicos,1.91,1.688,2.133,Sí,No,0.75,Quita 1 valores de O1 y 0 de O2 (Tukey)
+comunicar_entrega,ms,A2 sin las 5 primeras repeticiones,1.849,1.608,2.09,Sí,No,-2.48,Comprueba un arranque en frío que el calentamiento no hubiera absorbido
+comunicar_entrega,ms,A3 medianas,1.738,1.541,2.07,Sí,No,-8.33,"Bootstrap percentil, estratificado por caso"
+comunicar_entrega,ms,A4 bootstrap por bloques de 5,1.896,1.719,2.057,Sí,No,0,Admite dependencia entre repeticiones consecutivas
+responder_estado,ms,A0 principal,2.421,2.323,2.519,Sí,—,0,"Diferencia de medias, Welch, todas las válidas"
+responder_estado,ms,A1 sin atípicos,2.426,2.332,2.519,Sí,No,0.19,Quita 10 valores de O1 y 1 de O2 (Tukey)
+responder_estado,ms,A2 sin las 5 primeras repeticiones,2.399,2.291,2.507,Sí,No,-0.91,Comprueba un arranque en frío que el calentamiento no hubiera absorbido
+responder_estado,ms,A3 medianas,2.434,2.333,2.543,Sí,No,0.55,"Bootstrap percentil, estratificado por caso"
+responder_estado,ms,A4 bootstrap por bloques de 5,2.421,2.33,2.514,Sí,No,0,Admite dependencia entre repeticiones consecutivas
+responder_estado,ms,"A5 unidad = caso (n = 3, pareado)",2.421,2.018,2.825,Sí,No,0,Evita la pseudorreplicación: 3 casos y no 90 ejecuciones
+responder_estado,ms,A6 solo alquilaya,2.311,2.162,2.459,Sí,No,-4.57,Un caso a la vez
+responder_estado,ms,A6 solo biblioteca,2.345,2.156,2.535,Sí,No,-3.13,Un caso a la vez
+responder_estado,ms,A6 solo calendario,2.608,2.438,2.777,Sí,No,7.7,Un caso a la vez
+memoria_total,MB,A0 principal,127.9,127.9,128,Sí,—,0,"Diferencia de medias, Welch, todas las válidas"
+memoria_total,MB,A1 sin atípicos,128,127.9,128,Sí,No,0.04,Quita 4 valores de O1 y 6 de O2 (Tukey)
+memoria_total,MB,A2 sin las 5 primeras repeticiones,127.9,127.8,128,Sí,No,-0.02,Comprueba un arranque en frío que el calentamiento no hubiera absorbido
+memoria_total,MB,A3 medianas,128,127.9,128,Sí,No,0.05,"Bootstrap percentil, estratificado por caso"
+memoria_total,MB,A4 bootstrap por bloques de 5,127.9,127.8,128,Sí,No,0,Admite dependencia entre repeticiones consecutivas
+I7_nucleo_operativo,proporción de fallos propagados en O2,B0 principal: ejecuciones,,0,0.009037,—,—,,"0 de 330; ic_inf = proporción observada, ic_sup = cota superior unilateral 95 %. Cada ejecución como ensayo independiente"
+I7_nucleo_operativo,proporción de fallos propagados en O2,B1 unidad = serie,,0,0.2384,—,"No: sigue sin haber fallos propagados, pero con mucha menos precisión",,"0 de 11; ic_inf = proporción observada, ic_sup = cota superior unilateral 95 %. Una serie de 30 repeticiones cuenta como un solo ensayo: cota mucho más ancha"
+I7_nucleo_operativo,proporción de fallos propagados en O2,B2 peor caso: la inválida como fallo,,0.003021,0.01425,—,"Sí, solo bajo ese supuesto: un fallo propagado basta para rechazar HE3",,"1 de 331; ic_inf = proporción observada, ic_sup = cota superior unilateral 95 %. Supone que la ejecución excluida habría propagado el fallo (hipotético). Lo que se conserva de su registro indica lo contrario: mismo pid del núcleo antes y después (2781), y Biblioteca y Calendario en OK"
+I7_nucleo_operativo,proporción de fallos propagados en O2,"B3 solo fallos que terminan el proceso (a, b)",,0,0.01651,—,No,,"0 de 180; ic_inf = proporción observada, ic_sup = cota superior unilateral 95 %. Los únicos en que O1 y O2 difieren"
+I8_demas_operativos,proporción de fallos propagados en O2,B0 principal: ejecuciones,,0,0.009037,—,—,,"0 de 330; ic_inf = proporción observada, ic_sup = cota superior unilateral 95 %. Cada ejecución como ensayo independiente"
+I8_demas_operativos,proporción de fallos propagados en O2,B1 unidad = serie,,0,0.2384,—,"No: sigue sin haber fallos propagados, pero con mucha menos precisión",,"0 de 11; ic_inf = proporción observada, ic_sup = cota superior unilateral 95 %. Una serie de 30 repeticiones cuenta como un solo ensayo: cota mucho más ancha"
+I8_demas_operativos,proporción de fallos propagados en O2,B2 peor caso: la inválida como fallo,,0.003021,0.01425,—,"Sí, solo bajo ese supuesto: un fallo propagado basta para rechazar HE3",,"1 de 331; ic_inf = proporción observada, ic_sup = cota superior unilateral 95 %. Supone que la ejecución excluida habría propagado el fallo (hipotético). Lo que se conserva de su registro indica lo contrario: mismo pid del núcleo antes y después (2781), y Biblioteca y Calendario en OK"
+I8_demas_operativos,proporción de fallos propagados en O2,"B3 solo fallos que terminan el proceso (a, b)",,0,0.01651,—,No,,"0 de 180; ic_inf = proporción observada, ic_sup = cota superior unilateral 95 %. Los únicos en que O1 y O2 difieren"

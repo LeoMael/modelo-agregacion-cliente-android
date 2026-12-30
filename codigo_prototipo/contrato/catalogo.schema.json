@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ejemplo.edu/contrato/v0.2/catalogo.schema.json",
+  "title": "Catálogo de servicios aprobados (contrato v0.2)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "actualizado", "servicios"],
+  "properties": {
+    "version": { "type": "integer", "minimum": 1 },
+    "actualizado": { "type": "string", "format": "date-time" },
+    "servicios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["paquete", "huellas_sha256", "estado"],
+        "properties": {
+          "paquete": { "type": "string", "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$" },
+          "huellas_sha256": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^([0-9A-F]{2}:){31}[0-9A-F]{2}$" }
+          },
+          "estado": { "enum": ["aprobado", "suspendido"] },
+          "publicador": { "type": "string" },
+          "nivel_identidad": { "enum": ["L0", "L1-local", "L1-verificable", "L2"] }
+        }
+      }
+    }
+  }
+}

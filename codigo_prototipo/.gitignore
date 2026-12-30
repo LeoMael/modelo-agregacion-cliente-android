@@ -1,0 +1,22 @@
+# Compilación
+.gradle/
+build/
+.kotlin/
+local.properties
+*.apk
+*.aab
+
+# Secretos: nunca al repositorio
+*.jks
+*.keystore
+firma.properties
+.env
+*.jwk
+
+# IDE
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc

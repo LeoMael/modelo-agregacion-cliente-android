@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Ve a las aplicaciones que declaran la acción del contrato, como el núcleo. -->
+    <queries>
+        <intent>
+            <action android:name="edu.ejemplo.contrato.SERVICIO" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:label="@string/app_name"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ConsentimientoActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.Material.Light.Dialog.NoActionBar">
+            <intent-filter>
+                <action android:name="edu.ejemplo.nucleo.CONSENTIMIENTO" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <service android:name=".CapacidadesService" android:exported="true">
+            <intent-filter>
+                <action android:name="edu.ejemplo.nucleo.CAPACIDADES" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>
